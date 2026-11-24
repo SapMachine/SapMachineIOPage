@@ -8883,6 +8883,13 @@
                   "checksum": "aa6ae0b0971fac5332581643cd560a67b13021cf58c1b948f0b3aed82fdffd16",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_macos-aarch64_bin.tar.gz"
                 }
+              },
+              "windows-x64": {
+                "zip": {
+                  "name": "sapmachine-jdk-25.0.6-ea.2_windows-x64_bin.zip",
+                  "checksum": "e078b708f5737df1e7e53d4c609a435c4a2734bda854992da1ae7c6c43a31ad7",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_windows-x64_bin.zip"
+                }
               }
             },
             "jre": {
@@ -8931,6 +8938,13 @@
                   "name": "sapmachine-jre-25.0.6-ea.2_macos-aarch64_bin.tar.gz",
                   "checksum": "dc9c1914c4ed4bd4f7d5b5d9d11e5c1d40f31f2b783e8da568d088449ed63613",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_macos-aarch64_bin.tar.gz"
+                }
+              },
+              "windows-x64": {
+                "zip": {
+                  "name": "sapmachine-jre-25.0.6-ea.2_windows-x64_bin.zip",
+                  "checksum": "96545add497a1b6758013c8f6eb8dfaa3ef0ccb1c77872b39368ef94172f53b5",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_windows-x64_bin.zip"
                 }
               }
             }
