@@ -399,7 +399,8 @@
             "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jdk-21.0.14-ea.2_macos-aarch64_bin.dmg",
             "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jdk-21.0.14-ea.2_macos-aarch64_bin.tar.gz",
             "macos-x64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jdk-21.0.14-ea.2_macos-x64_bin.dmg",
-            "macos-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jdk-21.0.14-ea.2_macos-x64_bin.tar.gz"
+            "macos-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jdk-21.0.14-ea.2_macos-x64_bin.tar.gz",
+            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jdk-21.0.14-ea.2_windows-x64_bin.zip"
           },
           "jre": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_aix-ppc64_bin.tar.gz",
@@ -410,16 +411,8 @@
             "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_macos-aarch64_bin.dmg",
             "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_macos-aarch64_bin.tar.gz",
             "macos-x64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_macos-x64_bin.dmg",
-            "macos-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_macos-x64_bin.tar.gz"
-          }
-        },
-        {
-          "tag": "sapmachine-21.0.14+1",
-          "jdk": {
-            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B1/sapmachine-jdk-21.0.14-ea.1_windows-x64_bin.zip"
-          },
-          "jre": {
-            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B1/sapmachine-jre-21.0.14-ea.1_windows-x64_bin.zip"
+            "macos-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_macos-x64_bin.tar.gz",
+            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B2/sapmachine-jre-21.0.14-ea.2_windows-x64_bin.zip"
           }
         }
       ],
@@ -435,7 +428,8 @@
             "macos-aarch64-installer": "sha256 3f0a4e12999bcc24aabfee4ecf2e988bdd8d627c9d3ee98abc7d823192c5f130",
             "macos-aarch64": "sha256 29bfaf4bf696d70634a44741fabeb06fd33e2dfc45ec905d1983a8ca6de4d687",
             "macos-x64-installer": "sha256 bc068139bf389273f4caea2c044c0ce742716139a0e251cf503c7b8207f65d72",
-            "macos-x64": "sha256 82c9598b4cc9666dd19ce3239e51057152bf6654ec259f54040b668062ccbad3"
+            "macos-x64": "sha256 82c9598b4cc9666dd19ce3239e51057152bf6654ec259f54040b668062ccbad3",
+            "windows-x64": "sha256 bcc3093a4b3da320f808ce1f0af08d4d7ab1c25097fda4b26fe87ebc93148421"
           },
           "jre": {
             "aix-ppc64": "sha256 b401c60530d353b9e52b8266b7006d272a65c4735dcb28b3fbe5b213638959e2",
@@ -446,16 +440,8 @@
             "macos-aarch64-installer": "sha256 1cc263a94215ee65822208a15da6267029d903f3407d6fcfd3ee078c4ed84474",
             "macos-aarch64": "sha256 88aedc3d151fc19279ff6222c933a7d2ee9cb5a70bfa779a9d708dba1192127d",
             "macos-x64-installer": "sha256 da75f76a45d7a426ad2fe7e88d6dd2319538b4ec449add0316aa2ab0456bab27",
-            "macos-x64": "sha256 052a7c9e8dab4decd17cdb4a104ef0f82c9e8a41b65b09ed6eabe756c5825f54"
-          }
-        },
-        {
-          "tag": "sapmachine-21.0.14+1",
-          "jdk": {
-            "windows-x64": "sha256 919dd46f30c691140743dd2e167e8ac30a2cd995f57d14455345d376e5eca4ff"
-          },
-          "jre": {
-            "windows-x64": "sha256 5fed54637f84d48b064cbc4fee885477ca2b9993e39b32d6802c5cdf3b3728db"
+            "macos-x64": "sha256 052a7c9e8dab4decd17cdb4a104ef0f82c9e8a41b65b09ed6eabe756c5825f54",
+            "windows-x64": "sha256 90fb2ca604cbcbf6b09c4ee1f6d7364bb05a3540c8c095dd6d4c45b2e8d356b2"
           }
         }
       ]
