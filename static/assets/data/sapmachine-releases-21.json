@@ -34,6 +34,18 @@
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_linux-x64-musl_bin.tar.gz"
               }
             },
+            "macos-aarch64": {
+              "dmg": {
+                "name": "sapmachine-jdk-21.0.14-ea.3_macos-aarch64_bin.dmg",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_macos-aarch64_bin.dmg",
+                "checksum": "f6591b10b4e6c4feb8d81cbb6e89934a0257760bd5c432858b9693cb106f54c5"
+              },
+              "tar.gz": {
+                "name": "sapmachine-jdk-21.0.14-ea.3_macos-aarch64_bin.tar.gz",
+                "checksum": "a0261394f087ce912be81328f43ec52fb21b80b272e8f929b68931cb0e9bcfac",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_macos-aarch64_bin.tar.gz"
+              }
+            },
             "macos-x64": {
               "dmg": {
                 "name": "sapmachine-jdk-21.0.14-ea.3_macos-x64_bin.dmg",
@@ -74,6 +86,18 @@
                 "name": "sapmachine-jre-21.0.14-ea.3_linux-x64-musl_bin.tar.gz",
                 "checksum": "5468e463fa0ab0b2615ac407522f69af8b5c2a8c95cd80a59a205bac5e371f5e",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_linux-x64-musl_bin.tar.gz"
+              }
+            },
+            "macos-aarch64": {
+              "dmg": {
+                "name": "sapmachine-jre-21.0.14-ea.3_macos-aarch64_bin.dmg",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_macos-aarch64_bin.dmg",
+                "checksum": "432687b297fe70287bfbf186af054e4ce0682aad021b484ed896a16396ed89cc"
+              },
+              "tar.gz": {
+                "name": "sapmachine-jre-21.0.14-ea.3_macos-aarch64_bin.tar.gz",
+                "checksum": "a3f3c9b3137b66b783caafd63189c38f625fb86947e87211cf33ef36eae70e73",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_macos-aarch64_bin.tar.gz"
               }
             },
             "macos-x64": {
