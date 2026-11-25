@@ -37735,6 +37735,13 @@
                   "checksum": "c56f7322c867b3522a765e3d9b27ed9a1ba4222f093b6a57a89f5189595c7ca5",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_macos-x64_bin.tar.gz"
                 }
+              },
+              "windows-x64": {
+                "zip": {
+                  "name": "sapmachine-jdk-21.0.14-ea.3_windows-x64_bin.zip",
+                  "checksum": "4a6663c54c1319da65225fb5e2a80283eb547a525c62a21f3c164801a0447a15",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_windows-x64_bin.zip"
+                }
               }
             },
             "jre": {
@@ -37795,6 +37802,13 @@
                   "name": "sapmachine-jre-21.0.14-ea.3_macos-x64_bin.tar.gz",
                   "checksum": "8e38d54c1659fea4cf1841f82b1dc6672d22997745c3aaddab6efade3e9762d2",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_macos-x64_bin.tar.gz"
+                }
+              },
+              "windows-x64": {
+                "zip": {
+                  "name": "sapmachine-jre-21.0.14-ea.3_windows-x64_bin.zip",
+                  "checksum": "2621f4d0701c14cbcf8688d137d4fd97afd476fc36ea69a0703a13bac30a697e",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_windows-x64_bin.zip"
                 }
               }
             }
