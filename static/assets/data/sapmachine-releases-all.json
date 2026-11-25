@@ -37672,6 +37672,58 @@
   "21": {
     "updates": {
       "21.0.14": {
+        "sapmachine-21.0.14+3": {
+          "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-21.0.14%2B3",
+          "ea": "true",
+          "assets": {
+            "jdk": {
+              "aix-ppc64": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-21.0.14-ea.3_aix-ppc64_bin.tar.gz",
+                  "checksum": "0ded933226d9924d3bb61262f46478a2f94ea0d5416e8ddd19a03086c47571e1",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_aix-ppc64_bin.tar.gz"
+                }
+              },
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-21.0.14-ea.3_linux-ppc64le_bin.tar.gz",
+                  "checksum": "449be29ec231a36e6a5b70f1ba6d531b3a028273388f04d6b85c268fd836f7bf",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_linux-ppc64le_bin.tar.gz"
+                }
+              },
+              "linux-x64-musl": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-21.0.14-ea.3_linux-x64-musl_bin.tar.gz",
+                  "checksum": "348ebf450c3f4ac945f423bbb8cb1ae9f905745d843e70d2f089e2dbff9ea1f0",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jdk-21.0.14-ea.3_linux-x64-musl_bin.tar.gz"
+                }
+              }
+            },
+            "jre": {
+              "aix-ppc64": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-21.0.14-ea.3_aix-ppc64_bin.tar.gz",
+                  "checksum": "1df5dcbbff712c0bfd57a6fd13cb317e26726bbd5f5e7618de41965bbc3a8257",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_aix-ppc64_bin.tar.gz"
+                }
+              },
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-21.0.14-ea.3_linux-ppc64le_bin.tar.gz",
+                  "checksum": "224411144a5efc231f8346b7e0c4a61006360f19f9ff2b0bee6d4ad5c9271c2c",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_linux-ppc64le_bin.tar.gz"
+                }
+              },
+              "linux-x64-musl": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-21.0.14-ea.3_linux-x64-musl_bin.tar.gz",
+                  "checksum": "5468e463fa0ab0b2615ac407522f69af8b5c2a8c95cd80a59a205bac5e371f5e",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B3/sapmachine-jre-21.0.14-ea.3_linux-x64-musl_bin.tar.gz"
+                }
+              }
+            }
+          }
+        },
         "sapmachine-21.0.14+2": {
           "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-21.0.14%2B2",
           "ea": "true",
