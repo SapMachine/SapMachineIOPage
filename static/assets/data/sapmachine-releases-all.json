@@ -8947,6 +8947,18 @@
                   "checksum": "b68df3871d159ada711157c459fb0be5e0a18ff1196029ef12bb7f4d3c0302b1",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-x64-musl_bin.tar.gz"
                 }
+              },
+              "macos-aarch64": {
+                "dmg": {
+                  "name": "sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.dmg",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.dmg",
+                  "checksum": "7d6cd81d514a035d648b037c7f73e22ee050d0d30115123583e21c47b9519b6d"
+                },
+                "tar.gz": {
+                  "name": "sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.tar.gz",
+                  "checksum": "54e1ebd1648ee3ed6da218dfa59cacd0d2b8c49fea489cc368be882881197a24",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.tar.gz"
+                }
               }
             },
             "jre": {
@@ -8955,6 +8967,18 @@
                   "name": "sapmachine-jre-25.0.6-ea.3_linux-x64-musl_bin.tar.gz",
                   "checksum": "7b4c55ef0b39ef8ea43044faad13c18a417212a5ad85092de96fef36c55db7cc",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-x64-musl_bin.tar.gz"
+                }
+              },
+              "macos-aarch64": {
+                "dmg": {
+                  "name": "sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.dmg",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.dmg",
+                  "checksum": "3e21832599d097f9b52a2eea2bf32cd4510806a04b2b51fcac77ce653b0a4f72"
+                },
+                "tar.gz": {
+                  "name": "sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.tar.gz",
+                  "checksum": "41cbb78aafdefee66facee6802952d0cf3f3132acd25fe7264c44daf650f384d",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.tar.gz"
                 }
               }
             }

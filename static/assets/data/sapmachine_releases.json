@@ -247,10 +247,14 @@
         {
           "tag": "sapmachine-25.0.6+3",
           "jdk": {
-            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-x64-musl_bin.tar.gz"
+            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-x64-musl_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.tar.gz"
           },
           "jre": {
-            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-x64-musl_bin.tar.gz"
+            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-x64-musl_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.tar.gz"
           }
         },
         {
@@ -260,8 +264,6 @@
             "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_linux-x64_bin.tar.gz",
-            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_macos-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_windows-x64_bin.zip"
           },
           "jre": {
@@ -269,8 +271,6 @@
             "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_linux-x64_bin.tar.gz",
-            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_macos-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_windows-x64_bin.zip"
           }
         },
@@ -290,10 +290,14 @@
         {
           "tag": "sapmachine-25.0.6+3",
           "jdk": {
-            "linux-x64-musl": "sha256 b68df3871d159ada711157c459fb0be5e0a18ff1196029ef12bb7f4d3c0302b1"
+            "linux-x64-musl": "sha256 b68df3871d159ada711157c459fb0be5e0a18ff1196029ef12bb7f4d3c0302b1",
+            "macos-aarch64-installer": "sha256 7d6cd81d514a035d648b037c7f73e22ee050d0d30115123583e21c47b9519b6d",
+            "macos-aarch64": "sha256 54e1ebd1648ee3ed6da218dfa59cacd0d2b8c49fea489cc368be882881197a24"
           },
           "jre": {
-            "linux-x64-musl": "sha256 7b4c55ef0b39ef8ea43044faad13c18a417212a5ad85092de96fef36c55db7cc"
+            "linux-x64-musl": "sha256 7b4c55ef0b39ef8ea43044faad13c18a417212a5ad85092de96fef36c55db7cc",
+            "macos-aarch64-installer": "sha256 3e21832599d097f9b52a2eea2bf32cd4510806a04b2b51fcac77ce653b0a4f72",
+            "macos-aarch64": "sha256 41cbb78aafdefee66facee6802952d0cf3f3132acd25fe7264c44daf650f384d"
           }
         },
         {
@@ -303,8 +307,6 @@
             "linux-aarch64": "sha256 eb65b9df1ba16e0b2b2b16ca1b6b2a1ddcb8e25b9f700d237e84014a23b9ab4f",
             "linux-ppc64le": "sha256 a006981368e89749f77dfc2a412740589fb140fd3d39d203e77d3e154ae162d0",
             "linux-x64": "sha256 5e87a023528c4788097e50cdc1d5dfb4e01b3719f9c4408af29d8018afb67334",
-            "macos-aarch64-installer": "sha256 abf7218f903f1733a8a3548980f88096d5aa666aa8517b5cf27af202cecfcc73",
-            "macos-aarch64": "sha256 aa6ae0b0971fac5332581643cd560a67b13021cf58c1b948f0b3aed82fdffd16",
             "windows-x64": "sha256 e078b708f5737df1e7e53d4c609a435c4a2734bda854992da1ae7c6c43a31ad7"
           },
           "jre": {
@@ -312,8 +314,6 @@
             "linux-aarch64": "sha256 31d7b6ef6b69f04f0583cf8a23dfb63e8b54069050d296aaf1efefd7d0006f33",
             "linux-ppc64le": "sha256 b93ae92cf3652c6be31c239fe538d7e3b0ca4a0d35f304756dc092fb969e4f65",
             "linux-x64": "sha256 053cb533addee713a755e7de00e6e51ee2a1af65347dd3bee0a4a83358236be0",
-            "macos-aarch64-installer": "sha256 254797a8c96f194e24338f9774fe4d3b7324f1a27b7adfb7861c9c19e0fbbe5e",
-            "macos-aarch64": "sha256 dc9c1914c4ed4bd4f7d5b5d9d11e5c1d40f31f2b783e8da568d088449ed63613",
             "windows-x64": "sha256 96545add497a1b6758013c8f6eb8dfaa3ef0ccb1c77872b39368ef94172f53b5"
           }
         },
