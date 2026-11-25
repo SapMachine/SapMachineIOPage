@@ -7,6 +7,10 @@
       {
         "tag": "sapmachine-28+25",
         "jdk": {
+          "linux-ppc64le": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-ppc64le_bin.tar.gz",
+            "checksum": "sha256 24465a6eb3fd6e26c8713233e7d463144571aea3d822f98871918141f5f8ecff"
+          },
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-x64_bin.tar.gz",
             "checksum": "sha256 28daa6e85a78d0707910d95c19ea8587c5d9cbfad68ff88dbcfbf242f2d2c494"
@@ -25,6 +29,10 @@
           }
         },
         "jre": {
+          "linux-ppc64le": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-ppc64le_bin.tar.gz",
+            "checksum": "sha256 3be38e1a79f698d3eb2c6c4d3455b099d6eb16ab05b2aa415ea23fe9adae50ac"
+          },
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-x64_bin.tar.gz",
             "checksum": "sha256 fefad95a1a45b90c2696dc7322dc38d4d52ad7cdb9e9ee2dad9398878a39ea55"
@@ -54,10 +62,6 @@
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jdk-28-ea.24_linux-aarch64_bin.tar.gz",
             "checksum": "sha256 d696a516c172df77ce527e49b84fe65f6c6b91736a8b155d2fc5e86207ed4cb5"
           },
-          "linux-ppc64le": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jdk-28-ea.24_linux-ppc64le_bin.tar.gz",
-            "checksum": "sha256 48e15b6ef349d15a5172af50fdf1447d8a175b32da89c7eebe98ca746dddfa42"
-          },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jdk-28-ea.24_windows-x64_bin.zip",
             "checksum": "sha256 cf4984def381b7a5893cae760abc4c3d3b67b857004fc4ac26a6cd0260115dc5"
@@ -71,10 +75,6 @@
           "linux-aarch64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jre-28-ea.24_linux-aarch64_bin.tar.gz",
             "checksum": "sha256 5409ae8513cb621f009067504eb8f840ac835ff1d29009ebe7b3abe21a96d015"
-          },
-          "linux-ppc64le": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jre-28-ea.24_linux-ppc64le_bin.tar.gz",
-            "checksum": "sha256 e39c161e1644bf3863ea3e1c4e466a920faac17d00f9d1fb18babab3f9f44eb6"
           },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jre-28-ea.24_windows-x64_bin.zip",
