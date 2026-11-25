@@ -73,31 +73,24 @@
         {
           "tag": "sapmachine-28+25",
           "jdk": {
+            "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_aix-ppc64_bin.tar.gz",
             "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-x64-musl_bin.tar.gz",
             "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_macos-aarch64_bin.tar.gz"
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_macos-aarch64_bin.tar.gz",
+            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_windows-x64_bin.zip"
           },
           "jre": {
+            "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_aix-ppc64_bin.tar.gz",
             "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-x64-musl_bin.tar.gz",
             "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_macos-aarch64_bin.tar.gz"
-          }
-        },
-        {
-          "tag": "sapmachine-28+24",
-          "jdk": {
-            "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jdk-28-ea.24_aix-ppc64_bin.tar.gz",
-            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jdk-28-ea.24_windows-x64_bin.zip"
-          },
-          "jre": {
-            "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jre-28-ea.24_aix-ppc64_bin.tar.gz",
-            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B24/sapmachine-jre-28-ea.24_windows-x64_bin.zip"
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_macos-aarch64_bin.tar.gz",
+            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_windows-x64_bin.zip"
           }
         }
       ],
@@ -105,31 +98,24 @@
         {
           "tag": "sapmachine-28+25",
           "jdk": {
+            "aix-ppc64": "sha256 6d3c85cd62a2892a317cffa3911ade70b8d6a3709e0becfe2b35894f2f8e09de",
             "linux-aarch64": "sha256 aed7a88f4475e33892897b890910979453e304a0cd3f1f220ee218c41548a0ca",
             "linux-ppc64le": "sha256 24465a6eb3fd6e26c8713233e7d463144571aea3d822f98871918141f5f8ecff",
             "linux-x64": "sha256 28daa6e85a78d0707910d95c19ea8587c5d9cbfad68ff88dbcfbf242f2d2c494",
             "linux-x64-musl": "sha256 70ee53bdfffa61ff13831c7fc1c57f34cd3f14d0b43843b83db511064ae00c9d",
             "macos-aarch64-installer": "sha256 721f91c36e8f06e05ed8bb0d2de4279bc730110fafedb11596cf3089f17375fc",
-            "macos-aarch64": "sha256 c593433b0b585726522633af55ebc5e1a4766883bccaa5f4c8ae71f4b28b3c8a"
+            "macos-aarch64": "sha256 c593433b0b585726522633af55ebc5e1a4766883bccaa5f4c8ae71f4b28b3c8a",
+            "windows-x64": "sha256 29459cb01f8c3ae62e56eff83ef8522274915f41a9daae5e1e48601d3bd0f079"
           },
           "jre": {
+            "aix-ppc64": "sha256 5678c8687b5640ed9e0d5795d2de734b73cd3c47c4582515911c64c0b1adb2f6",
             "linux-aarch64": "sha256 4b4638cf2b27f744e4d51348f1ffe56041257b9d87ce7d1928869ed5f4c9e74d",
             "linux-ppc64le": "sha256 3be38e1a79f698d3eb2c6c4d3455b099d6eb16ab05b2aa415ea23fe9adae50ac",
             "linux-x64": "sha256 fefad95a1a45b90c2696dc7322dc38d4d52ad7cdb9e9ee2dad9398878a39ea55",
             "linux-x64-musl": "sha256 02f49f88e51f4835801fac7242a62ea7e9fd13ec047f6a83223742dd5d8d1f77",
             "macos-aarch64-installer": "sha256 235cc9497ae5f04a56471abb453ed4fdf211a7e0039ecf9b10e5e3a0c1e2d1e8",
-            "macos-aarch64": "sha256 e3fe93cf53c192fbff19314d452474d63d601488a263b46a8d0d0d49d312664f"
-          }
-        },
-        {
-          "tag": "sapmachine-28+24",
-          "jdk": {
-            "aix-ppc64": "sha256 66ed9a5c57c75e6ad711cb9b72171d01513c9cf3ff16cc276ab6b7688e94b5d5",
-            "windows-x64": "sha256 cf4984def381b7a5893cae760abc4c3d3b67b857004fc4ac26a6cd0260115dc5"
-          },
-          "jre": {
-            "aix-ppc64": "sha256 2da2839b6604ffd267453439e014805b55204b54d532b9c5cebd4913a6204570",
-            "windows-x64": "sha256 7287d38daea1a1f4229f7561c344b64cfb121b497d151257c1fdc9ad4808b783"
+            "macos-aarch64": "sha256 e3fe93cf53c192fbff19314d452474d63d601488a263b46a8d0d0d49d312664f",
+            "windows-x64": "sha256 d1dfdda03527ba8b9b1c879fdde8b8a5ecabb87a308d254db0f6754062005072"
           }
         }
       ]
