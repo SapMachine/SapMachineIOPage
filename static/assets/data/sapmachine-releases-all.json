@@ -8948,6 +8948,20 @@
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_aix-ppc64_bin.tar.gz"
                 }
               },
+              "linux-aarch64": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-25.0.6-ea.3_linux-aarch64_bin.tar.gz",
+                  "checksum": "33c16c8d29948bbf5cebe93d36b1469b5787d91fbac945e3c7277669dfed354c",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-aarch64_bin.tar.gz"
+                }
+              },
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-25.0.6-ea.3_linux-ppc64le_bin.tar.gz",
+                  "checksum": "30f00d6a1024ac16f565e701dc886bf08616b6f009479eaa59387e15f6c72ee7",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-ppc64le_bin.tar.gz"
+                }
+              },
               "linux-x64": {
                 "tar.gz": {
                   "name": "sapmachine-jdk-25.0.6-ea.3_linux-x64_bin.tar.gz",
@@ -8981,6 +8995,20 @@
                   "name": "sapmachine-jre-25.0.6-ea.3_aix-ppc64_bin.tar.gz",
                   "checksum": "47c4567d3e41a293d1725272b96aab95bb7c2495b4e1785ce64ba9020cec216b",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_aix-ppc64_bin.tar.gz"
+                }
+              },
+              "linux-aarch64": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-25.0.6-ea.3_linux-aarch64_bin.tar.gz",
+                  "checksum": "d91ad11b608549f79195405a6e4ff963ff581bb4e9ab3d2baa99c17a2771b8f3",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-aarch64_bin.tar.gz"
+                }
+              },
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-25.0.6-ea.3_linux-ppc64le_bin.tar.gz",
+                  "checksum": "1b3e711b1114dd3a09bf0bd99cb2e3221084b508684ccc4aa4965d5ea48eec9e",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-ppc64le_bin.tar.gz"
                 }
               },
               "linux-x64": {

@@ -260,6 +260,14 @@
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_aix-ppc64_bin.tar.gz",
             "checksum": "sha256 c8bcbff4571d873833e401bee117b73e6d0316cf6fb20c401683166e802c44d3"
           },
+          "linux-aarch64": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-aarch64_bin.tar.gz",
+            "checksum": "sha256 33c16c8d29948bbf5cebe93d36b1469b5787d91fbac945e3c7277669dfed354c"
+          },
+          "linux-ppc64le": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-ppc64le_bin.tar.gz",
+            "checksum": "sha256 30f00d6a1024ac16f565e701dc886bf08616b6f009479eaa59387e15f6c72ee7"
+          },
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-x64_bin.tar.gz",
             "checksum": "sha256 05c22a304eb2b59bb3ad4b8a69c0434d3eabfaff28998d159c59dfad98f8ba0a"
@@ -282,6 +290,14 @@
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_aix-ppc64_bin.tar.gz",
             "checksum": "sha256 47c4567d3e41a293d1725272b96aab95bb7c2495b4e1785ce64ba9020cec216b"
           },
+          "linux-aarch64": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-aarch64_bin.tar.gz",
+            "checksum": "sha256 d91ad11b608549f79195405a6e4ff963ff581bb4e9ab3d2baa99c17a2771b8f3"
+          },
+          "linux-ppc64le": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-ppc64le_bin.tar.gz",
+            "checksum": "sha256 1b3e711b1114dd3a09bf0bd99cb2e3221084b508684ccc4aa4965d5ea48eec9e"
+          },
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-x64_bin.tar.gz",
             "checksum": "sha256 4803f4d721082d459fdb168cb4f28fa3ecb010e6bf0459460c7b4125853a45bf"
@@ -303,28 +319,12 @@
       {
         "tag": "sapmachine-25.0.6+2",
         "jdk": {
-          "linux-aarch64": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_linux-aarch64_bin.tar.gz",
-            "checksum": "sha256 eb65b9df1ba16e0b2b2b16ca1b6b2a1ddcb8e25b9f700d237e84014a23b9ab4f"
-          },
-          "linux-ppc64le": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_linux-ppc64le_bin.tar.gz",
-            "checksum": "sha256 a006981368e89749f77dfc2a412740589fb140fd3d39d203e77d3e154ae162d0"
-          },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jdk-25.0.6-ea.2_windows-x64_bin.zip",
             "checksum": "sha256 e078b708f5737df1e7e53d4c609a435c4a2734bda854992da1ae7c6c43a31ad7"
           }
         },
         "jre": {
-          "linux-aarch64": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_linux-aarch64_bin.tar.gz",
-            "checksum": "sha256 31d7b6ef6b69f04f0583cf8a23dfb63e8b54069050d296aaf1efefd7d0006f33"
-          },
-          "linux-ppc64le": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_linux-ppc64le_bin.tar.gz",
-            "checksum": "sha256 b93ae92cf3652c6be31c239fe538d7e3b0ca4a0d35f304756dc092fb969e4f65"
-          },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B2/sapmachine-jre-25.0.6-ea.2_windows-x64_bin.zip",
             "checksum": "sha256 96545add497a1b6758013c8f6eb8dfaa3ef0ccb1c77872b39368ef94172f53b5"
