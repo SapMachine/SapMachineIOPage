@@ -8941,6 +8941,20 @@
           "ea": "true",
           "assets": {
             "jdk": {
+              "aix-ppc64": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-25.0.6-ea.3_aix-ppc64_bin.tar.gz",
+                  "checksum": "c8bcbff4571d873833e401bee117b73e6d0316cf6fb20c401683166e802c44d3",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_aix-ppc64_bin.tar.gz"
+                }
+              },
+              "linux-x64": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-25.0.6-ea.3_linux-x64_bin.tar.gz",
+                  "checksum": "05c22a304eb2b59bb3ad4b8a69c0434d3eabfaff28998d159c59dfad98f8ba0a",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-x64_bin.tar.gz"
+                }
+              },
               "linux-x64-musl": {
                 "tar.gz": {
                   "name": "sapmachine-jdk-25.0.6-ea.3_linux-x64-musl_bin.tar.gz",
@@ -8962,6 +8976,20 @@
               }
             },
             "jre": {
+              "aix-ppc64": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-25.0.6-ea.3_aix-ppc64_bin.tar.gz",
+                  "checksum": "47c4567d3e41a293d1725272b96aab95bb7c2495b4e1785ce64ba9020cec216b",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_aix-ppc64_bin.tar.gz"
+                }
+              },
+              "linux-x64": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-25.0.6-ea.3_linux-x64_bin.tar.gz",
+                  "checksum": "4803f4d721082d459fdb168cb4f28fa3ecb010e6bf0459460c7b4125853a45bf",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-x64_bin.tar.gz"
+                }
+              },
               "linux-x64-musl": {
                 "tar.gz": {
                   "name": "sapmachine-jre-25.0.6-ea.3_linux-x64-musl_bin.tar.gz",
