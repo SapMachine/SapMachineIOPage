@@ -26,5 +26,8 @@ permissions:
 
 jobs:
   call:
-    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-checks-and-preview.yml@ci-shared
-    secrets: inherit
+    # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
+    # reusable workflow on the `ci-shared` branch changes.
+    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-checks-and-preview.yml@68ef5c787e9287ac92df66c2da9d6fc359dbb737 # ci-shared
+    # The reusable workflow declares no workflow_call secrets (PR checks run with
+    # the automatic GITHUB_TOKEN), so none are passed.

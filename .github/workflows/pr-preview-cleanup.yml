@@ -3,7 +3,7 @@
 # Caller stub — pull_request_target (closed) + schedule + manual triggers must
 # live on `main` (the default branch). The job logic is the reusable workflow of
 # the same name on the `ci-shared` branch (on: workflow_call). The reusable logic
-# is pulled from the pinned `@ci-shared` ref, never from PR code — safe for
+# is pulled from the pinned commit SHA below, never from PR code — safe for
 # pull_request_target. The event `github` context is inherited by the reusable.
 name: PR preview cleanup
 
@@ -30,5 +30,8 @@ permissions:
 
 jobs:
   call:
-    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-preview-cleanup.yml@ci-shared
-    secrets: inherit
+    # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
+    # reusable workflow on the `ci-shared` branch changes.
+    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-preview-cleanup.yml@68ef5c787e9287ac92df66c2da9d6fc359dbb737 # ci-shared
+    # The reusable workflow declares no workflow_call secrets (it uses the
+    # job's built-in github.token), so no secrets are passed.

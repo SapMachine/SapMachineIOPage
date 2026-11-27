@@ -19,5 +19,9 @@ permissions:
 
 jobs:
   call:
-    uses: SapMachine/SapMachineIOPage/.github/workflows/sync-to-public.yml@ci-shared
-    secrets: inherit
+    # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
+    # reusable workflow on the `ci-shared` branch changes.
+    uses: SapMachine/SapMachineIOPage/.github/workflows/sync-to-public.yml@68ef5c787e9287ac92df66c2da9d6fc359dbb737 # ci-shared
+    # Pass only the secret the reusable workflow declares, not all secrets.
+    secrets:
+      SAPMACHINE_PAT_ON_GITHUB_COM: ${{ secrets.SAPMACHINE_PAT_ON_GITHUB_COM }}
