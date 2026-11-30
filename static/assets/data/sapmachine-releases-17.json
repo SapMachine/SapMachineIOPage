@@ -24,6 +24,13 @@
                 "checksum": "fdbc8b717a60e99eec91702d6b58ccc776dea3fcb00aff4d1fcd8fbc909f2d8f",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jdk-17.0.22-ea.4_macos-aarch64_bin.tar.gz"
               }
+            },
+            "windows-x64": {
+              "zip": {
+                "name": "sapmachine-jdk-17.0.22-ea.4_windows-x64_bin.zip",
+                "checksum": "fa193f10c71bedf84776ba3401fd7d136f6ba8ca5c19b328498d2337b02e78a5",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jdk-17.0.22-ea.4_windows-x64_bin.zip"
+              }
             }
           },
           "jre": {
@@ -44,6 +51,13 @@
                 "name": "sapmachine-jre-17.0.22-ea.4_macos-aarch64_bin.tar.gz",
                 "checksum": "a27818c3c8977b3192c799c61d0f4a0c05d879044651478f95246e6bb8bfcb53",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jre-17.0.22-ea.4_macos-aarch64_bin.tar.gz"
+              }
+            },
+            "windows-x64": {
+              "zip": {
+                "name": "sapmachine-jre-17.0.22-ea.4_windows-x64_bin.zip",
+                "checksum": "4db3e35d3fa03520118b1d2b4266b1174248ba249f1b98878ac0fede0b5b38a0",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jre-17.0.22-ea.4_windows-x64_bin.zip"
               }
             }
           }
