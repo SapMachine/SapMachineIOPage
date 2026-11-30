@@ -499,17 +499,24 @@
     "17-ea": {
       "releases": [
         {
+          "tag": "sapmachine-17.0.22+4",
+          "jdk": {
+            "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jdk-17.0.22-ea.4_linux-x64_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jdk-17.0.22-ea.4_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jdk-17.0.22-ea.4_macos-aarch64_bin.tar.gz"
+          },
+          "jre": {
+            "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jre-17.0.22-ea.4_linux-x64_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jre-17.0.22-ea.4_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B4/sapmachine-jre-17.0.22-ea.4_macos-aarch64_bin.tar.gz"
+          }
+        },
+        {
           "tag": "sapmachine-17.0.22+3",
           "jdk": {
-            "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jdk-17.0.22-ea.3_linux-x64_bin.tar.gz",
-            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jdk-17.0.22-ea.3_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jdk-17.0.22-ea.3_macos-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jdk-17.0.22-ea.3_windows-x64_bin.zip"
           },
           "jre": {
-            "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jre-17.0.22-ea.3_linux-x64_bin.tar.gz",
-            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jre-17.0.22-ea.3_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jre-17.0.22-ea.3_macos-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B3/sapmachine-jre-17.0.22-ea.3_windows-x64_bin.zip"
           }
         },
@@ -551,17 +558,24 @@
       ],
       "checksums": [
         {
+          "tag": "sapmachine-17.0.22+4",
+          "jdk": {
+            "linux-x64": "sha256 f5bb2adcecae4998d1554808b7d8c0e642c13dc93d0141b51e920a64bd43e50e",
+            "macos-aarch64-installer": "sha256 d771f9af3595f52e863705b7f63c07de9a2e2ba3da2021a9b8436fca60bad755",
+            "macos-aarch64": "sha256 fdbc8b717a60e99eec91702d6b58ccc776dea3fcb00aff4d1fcd8fbc909f2d8f"
+          },
+          "jre": {
+            "linux-x64": "sha256 db75cabebdc8750d92bbbe616be4da92539e2cddad00782a3258ab142bcd1b36",
+            "macos-aarch64-installer": "sha256 c46c32c6bc447c5a4c1581aca99ae720b5279190a9fc2c4898a618ea7905196e",
+            "macos-aarch64": "sha256 a27818c3c8977b3192c799c61d0f4a0c05d879044651478f95246e6bb8bfcb53"
+          }
+        },
+        {
           "tag": "sapmachine-17.0.22+3",
           "jdk": {
-            "linux-x64": "sha256 bb64ba6000dc1c0048a02c92c31919f4b621982725f40d9f2d6c8926e377f40b",
-            "macos-aarch64-installer": "sha256 3c6ab7ae782003afeca0cd6a3517c715992b82bd967435388a3f2c9610f3cddf",
-            "macos-aarch64": "sha256 d1b90ea847ba7a4b1140553106d832ccf39c09ef71de74f659afaee0dc1d9e33",
             "windows-x64": "sha256 62723c27ea93927efad0c1195483eb9faa8e60b37e6efa89fedbd197010fb065"
           },
           "jre": {
-            "linux-x64": "sha256 46440c75fa2d9c2939d1012ebe814291fe64a008e560f37986c35e0ec6a58c5e",
-            "macos-aarch64-installer": "sha256 7fb44fbab5910609042c0e816c5d9d05fe44ecdaf7c6eeace50d6a2557d020a4",
-            "macos-aarch64": "sha256 554f777d5ad9516f53b9467eefc3082f3f9d1f638f6b00c1f2bc12caccd1fa1c",
             "windows-x64": "sha256 a28b75d3994d4a2cd33c26f7dea7dfb3eba575307c44d11f78bb58d8cf214be0"
           }
         },
