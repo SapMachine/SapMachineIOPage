@@ -249,6 +249,10 @@
       {
         "tag": "sapmachine-25.0.6+4",
         "jdk": {
+          "linux-ppc64le": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B4/sapmachine-jdk-25.0.6-ea.4_linux-ppc64le_bin.tar.gz",
+            "checksum": "sha256 ba5992bbfb3670fcb21eeb0932295122f590c4f933a0a33e1fedf874070f9c70"
+          },
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B4/sapmachine-jdk-25.0.6-ea.4_linux-x64_bin.tar.gz",
             "checksum": "sha256 1743d56d39d96b3e31232871d9ab7acaba0da6341a613aa9b850dd1853836345"
@@ -259,6 +263,10 @@
           }
         },
         "jre": {
+          "linux-ppc64le": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B4/sapmachine-jre-25.0.6-ea.4_linux-ppc64le_bin.tar.gz",
+            "checksum": "sha256 041ec26b19cc6a64673ac01f791037ec176c085f75d42bad13c76f1632653123"
+          },
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B4/sapmachine-jre-25.0.6-ea.4_linux-x64_bin.tar.gz",
             "checksum": "sha256 25c64bbd727f18db27228659a72510616b962b3c093576e2bb0d91a110e88954"
@@ -279,10 +287,6 @@
           "linux-aarch64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-aarch64_bin.tar.gz",
             "checksum": "sha256 33c16c8d29948bbf5cebe93d36b1469b5787d91fbac945e3c7277669dfed354c"
-          },
-          "linux-ppc64le": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_linux-ppc64le_bin.tar.gz",
-            "checksum": "sha256 30f00d6a1024ac16f565e701dc886bf08616b6f009479eaa59387e15f6c72ee7"
           },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jdk-25.0.6-ea.3_macos-aarch64_bin.dmg",
@@ -305,10 +309,6 @@
           "linux-aarch64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-aarch64_bin.tar.gz",
             "checksum": "sha256 d91ad11b608549f79195405a6e4ff963ff581bb4e9ab3d2baa99c17a2771b8f3"
-          },
-          "linux-ppc64le": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_linux-ppc64le_bin.tar.gz",
-            "checksum": "sha256 1b3e711b1114dd3a09bf0bd99cb2e3221084b508684ccc4aa4965d5ea48eec9e"
           },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B3/sapmachine-jre-25.0.6-ea.3_macos-aarch64_bin.dmg",
