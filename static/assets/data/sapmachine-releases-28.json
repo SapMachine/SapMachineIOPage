@@ -7,6 +7,13 @@
         "ea": "true",
         "assets": {
           "jdk": {
+            "linux-x64": {
+              "tar.gz": {
+                "name": "sapmachine-jdk-28-ea.26_linux-x64_bin.tar.gz",
+                "checksum": "27b46f580de58cc91961285459dcca87f92867a22c2088bc4ec44eb170bf8ae6",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-x64_bin.tar.gz"
+              }
+            },
             "linux-x64-musl": {
               "tar.gz": {
                 "name": "sapmachine-jdk-28-ea.26_linux-x64-musl_bin.tar.gz",
@@ -28,6 +35,13 @@
             }
           },
           "jre": {
+            "linux-x64": {
+              "tar.gz": {
+                "name": "sapmachine-jre-28-ea.26_linux-x64_bin.tar.gz",
+                "checksum": "961bbf805f49b689fa61309e8e056cb5c3df126fad5a16bb1f11b8d1b7d9f2e6",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-x64_bin.tar.gz"
+              }
+            },
             "linux-x64-musl": {
               "tar.gz": {
                 "name": "sapmachine-jre-28-ea.26_linux-x64-musl_bin.tar.gz",
