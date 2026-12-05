@@ -14,6 +14,18 @@
                   "checksum": "78aa6dfea0b7d5b2bfa90ec694204d9c4c8c7ad70283e9a6d5840539c12d78c7",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-x64-musl_bin.tar.gz"
                 }
+              },
+              "macos-aarch64": {
+                "dmg": {
+                  "name": "sapmachine-jdk-28-ea.26_macos-aarch64_bin.dmg",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_macos-aarch64_bin.dmg",
+                  "checksum": "06536c49431ba75a2fb2687d5e3ff0b202f6c2c5f28947d563a3152e7a40202b"
+                },
+                "tar.gz": {
+                  "name": "sapmachine-jdk-28-ea.26_macos-aarch64_bin.tar.gz",
+                  "checksum": "0dd1bd574776f411daa0e6ebe2d97324dea43a26843e76ac75bc471fed4cd747",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_macos-aarch64_bin.tar.gz"
+                }
               }
             },
             "jre": {
@@ -22,6 +34,18 @@
                   "name": "sapmachine-jre-28-ea.26_linux-x64-musl_bin.tar.gz",
                   "checksum": "c6350af622c391aedaf34e140d3ca39d48d83544b850cdbe050321c301328896",
                   "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-x64-musl_bin.tar.gz"
+                }
+              },
+              "macos-aarch64": {
+                "dmg": {
+                  "name": "sapmachine-jre-28-ea.26_macos-aarch64_bin.dmg",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_macos-aarch64_bin.dmg",
+                  "checksum": "90486b03c8b92d67f09d59acf5708c07b533ab2995afdbd024c00e33a43e0d62"
+                },
+                "tar.gz": {
+                  "name": "sapmachine-jre-28-ea.26_macos-aarch64_bin.tar.gz",
+                  "checksum": "62a095543e19d4401b8b4802a06c2428abfd6ddaa3fdf8228c43738983317c24",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_macos-aarch64_bin.tar.gz"
                 }
               }
             }
