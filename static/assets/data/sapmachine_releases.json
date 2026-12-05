@@ -73,6 +73,7 @@
         {
           "tag": "sapmachine-28+26",
           "jdk": {
+            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-x64-musl_bin.tar.gz",
@@ -80,6 +81,7 @@
             "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_macos-aarch64_bin.tar.gz"
           },
           "jre": {
+            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-x64-musl_bin.tar.gz",
@@ -91,12 +93,10 @@
           "tag": "sapmachine-28+25",
           "jdk": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_aix-ppc64_bin.tar.gz",
-            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_windows-x64_bin.zip"
           },
           "jre": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_aix-ppc64_bin.tar.gz",
-            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_windows-x64_bin.zip"
           }
         }
@@ -105,6 +105,7 @@
         {
           "tag": "sapmachine-28+26",
           "jdk": {
+            "linux-aarch64": "sha256 4ac782c1a87f3a1b0d56dffd1841ea6cc20549514738cb04c26c680a507e611e",
             "linux-ppc64le": "sha256 00746e49f28976cc703811192f4d9861d2539afc1b2843257f156861eb6877fd",
             "linux-x64": "sha256 27b46f580de58cc91961285459dcca87f92867a22c2088bc4ec44eb170bf8ae6",
             "linux-x64-musl": "sha256 78aa6dfea0b7d5b2bfa90ec694204d9c4c8c7ad70283e9a6d5840539c12d78c7",
@@ -112,6 +113,7 @@
             "macos-aarch64": "sha256 0dd1bd574776f411daa0e6ebe2d97324dea43a26843e76ac75bc471fed4cd747"
           },
           "jre": {
+            "linux-aarch64": "sha256 89f6b5ee960598d0bf4017c2c9b59fa978bd6c1a68da5d2fa7c7f170d10009c2",
             "linux-ppc64le": "sha256 bb8812f06c0be22991c54e826c81561dbfae6ff665391edb92eeabff20c68bea",
             "linux-x64": "sha256 961bbf805f49b689fa61309e8e056cb5c3df126fad5a16bb1f11b8d1b7d9f2e6",
             "linux-x64-musl": "sha256 c6350af622c391aedaf34e140d3ca39d48d83544b850cdbe050321c301328896",
@@ -123,12 +125,10 @@
           "tag": "sapmachine-28+25",
           "jdk": {
             "aix-ppc64": "sha256 6d3c85cd62a2892a317cffa3911ade70b8d6a3709e0becfe2b35894f2f8e09de",
-            "linux-aarch64": "sha256 aed7a88f4475e33892897b890910979453e304a0cd3f1f220ee218c41548a0ca",
             "windows-x64": "sha256 29459cb01f8c3ae62e56eff83ef8522274915f41a9daae5e1e48601d3bd0f079"
           },
           "jre": {
             "aix-ppc64": "sha256 5678c8687b5640ed9e0d5795d2de734b73cd3c47c4582515911c64c0b1adb2f6",
-            "linux-aarch64": "sha256 4b4638cf2b27f744e4d51348f1ffe56041257b9d87ce7d1928869ed5f4c9e74d",
             "windows-x64": "sha256 d1dfdda03527ba8b9b1c879fdde8b8a5ecabb87a308d254db0f6754062005072"
           }
         }
