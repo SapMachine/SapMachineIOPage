@@ -5,6 +5,21 @@
     "ea": true,
     "releases": [
       {
+        "tag": "sapmachine-28+26",
+        "jdk": {
+          "linux-x64-musl": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jdk-28-ea.26_linux-x64-musl_bin.tar.gz",
+            "checksum": "sha256 78aa6dfea0b7d5b2bfa90ec694204d9c4c8c7ad70283e9a6d5840539c12d78c7"
+          }
+        },
+        "jre": {
+          "linux-x64-musl": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B26/sapmachine-jre-28-ea.26_linux-x64-musl_bin.tar.gz",
+            "checksum": "sha256 c6350af622c391aedaf34e140d3ca39d48d83544b850cdbe050321c301328896"
+          }
+        }
+      },
+      {
         "tag": "sapmachine-28+25",
         "jdk": {
           "aix-ppc64": {
@@ -22,10 +37,6 @@
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-x64_bin.tar.gz",
             "checksum": "sha256 28daa6e85a78d0707910d95c19ea8587c5d9cbfad68ff88dbcfbf242f2d2c494"
-          },
-          "linux-x64-musl": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_linux-x64-musl_bin.tar.gz",
-            "checksum": "sha256 70ee53bdfffa61ff13831c7fc1c57f34cd3f14d0b43843b83db511064ae00c9d"
           },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jdk-28-ea.25_macos-aarch64_bin.dmg",
@@ -56,10 +67,6 @@
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-x64_bin.tar.gz",
             "checksum": "sha256 fefad95a1a45b90c2696dc7322dc38d4d52ad7cdb9e9ee2dad9398878a39ea55"
-          },
-          "linux-x64-musl": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_linux-x64-musl_bin.tar.gz",
-            "checksum": "sha256 02f49f88e51f4835801fac7242a62ea7e9fd13ec047f6a83223742dd5d8d1f77"
           },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B25/sapmachine-jre-28-ea.25_macos-aarch64_bin.dmg",
