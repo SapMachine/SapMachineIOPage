@@ -38059,6 +38059,20 @@
           "ea": "true",
           "assets": {
             "jdk": {
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
+                  "checksum": "70407fa76061e36e85c1dacf97ac4a0d338209f738d46ec453e224a393f3f065",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz"
+                }
+              },
+              "linux-x64": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-21.0.14-ea.5_linux-x64_bin.tar.gz",
+                  "checksum": "9a919e16a552c331a355140edb55d5375a3fa9f47ecd6eafccba824b2bcad9f3",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-x64_bin.tar.gz"
+                }
+              },
               "linux-x64-musl": {
                 "tar.gz": {
                   "name": "sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
@@ -38068,6 +38082,20 @@
               }
             },
             "jre": {
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
+                  "checksum": "f02bb908f11f3d07ed4d43307ee89be624545a7fe4ef471befc57f6c9b125e21",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz"
+                }
+              },
+              "linux-x64": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-21.0.14-ea.5_linux-x64_bin.tar.gz",
+                  "checksum": "b34df2b54bfaf95f104235af6aa14f6ca2e81396b8603a3ed39ced13856287e5",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-x64_bin.tar.gz"
+                }
+              },
               "linux-x64-musl": {
                 "tar.gz": {
                   "name": "sapmachine-jre-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
