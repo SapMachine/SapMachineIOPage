@@ -76746,6 +76746,30 @@
   "17": {
     "updates": {
       "17.0.22": {
+        "sapmachine-17.0.22+5": {
+          "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-17.0.22%2B5",
+          "ea": "true",
+          "assets": {
+            "jdk": {
+              "linux-x64": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-17.0.22-ea.5_linux-x64_bin.tar.gz",
+                  "checksum": "ec3a09c4cfb876629c3621fa7f95e2a698b5b43bed6c2b8b5e00d75a1c50ea18",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B5/sapmachine-jdk-17.0.22-ea.5_linux-x64_bin.tar.gz"
+                }
+              }
+            },
+            "jre": {
+              "linux-x64": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-17.0.22-ea.5_linux-x64_bin.tar.gz",
+                  "checksum": "1d6e82d60bc855128fdf47ba73ff3e68e27711afb1a05cade2d8358fc2a49dc5",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B5/sapmachine-jre-17.0.22-ea.5_linux-x64_bin.tar.gz"
+                }
+              }
+            }
+          }
+        },
         "sapmachine-17.0.22+4": {
           "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-17.0.22%2B4",
           "ea": "true",
