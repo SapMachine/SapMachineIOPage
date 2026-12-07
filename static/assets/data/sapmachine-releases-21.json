@@ -6,6 +6,13 @@
         "ea": "true",
         "assets": {
           "jdk": {
+            "aix-ppc64": {
+              "tar.gz": {
+                "name": "sapmachine-jdk-21.0.14-ea.5_aix-ppc64_bin.tar.gz",
+                "checksum": "0b6bc34e27680840923a28d452f3bc4f14d0b280abc40dcfdd039e7cda8e4633",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_aix-ppc64_bin.tar.gz"
+              }
+            },
             "linux-ppc64le": {
               "tar.gz": {
                 "name": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
@@ -26,9 +33,28 @@
                 "checksum": "24cb8c7e6310aa4d33b9118400aba2418eef3c1fb9e880a49638ca9dca456838",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz"
               }
+            },
+            "macos-x64": {
+              "dmg": {
+                "name": "sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.dmg",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.dmg",
+                "checksum": "efa32c5cda034102bbeb6f9ca5f6af56ba9b70439431abdbf2570e8b306ef26b"
+              },
+              "tar.gz": {
+                "name": "sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.tar.gz",
+                "checksum": "f53d7f96994cd0d7385d308d3c792083843c2a3fd27ff8dd7a14821df54e1e40",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.tar.gz"
+              }
             }
           },
           "jre": {
+            "aix-ppc64": {
+              "tar.gz": {
+                "name": "sapmachine-jre-21.0.14-ea.5_aix-ppc64_bin.tar.gz",
+                "checksum": "ef40b8b9ca250e5b697ffa98c34af65492f0eec9b0c9a64613fbdac2805c8e96",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_aix-ppc64_bin.tar.gz"
+              }
+            },
             "linux-ppc64le": {
               "tar.gz": {
                 "name": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
@@ -48,6 +74,18 @@
                 "name": "sapmachine-jre-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
                 "checksum": "7aaaeea2c9326ed95885973f79cd2dacb31012c0acf2ff85abdfbeba8f27f666",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-x64-musl_bin.tar.gz"
+              }
+            },
+            "macos-x64": {
+              "dmg": {
+                "name": "sapmachine-jre-21.0.14-ea.5_macos-x64_bin.dmg",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_macos-x64_bin.dmg",
+                "checksum": "5ed5dfb214dedafa115e27947f37e03acc27f907fb29d4dab64c43fd1654dda6"
+              },
+              "tar.gz": {
+                "name": "sapmachine-jre-21.0.14-ea.5_macos-x64_bin.tar.gz",
+                "checksum": "6261f2c0d3b562f7c9ab7d18a4fe20b2f5869b5bf315bfc1534be32c89108114",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_macos-x64_bin.tar.gz"
               }
             }
           }
