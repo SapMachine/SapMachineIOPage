@@ -1,6 +1,30 @@
 {
   "updates": {
     "21.0.14": {
+      "sapmachine-21.0.14+5": {
+        "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-21.0.14%2B5",
+        "ea": "true",
+        "assets": {
+          "jdk": {
+            "linux-x64-musl": {
+              "tar.gz": {
+                "name": "sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
+                "checksum": "24cb8c7e6310aa4d33b9118400aba2418eef3c1fb9e880a49638ca9dca456838",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz"
+              }
+            }
+          },
+          "jre": {
+            "linux-x64-musl": {
+              "tar.gz": {
+                "name": "sapmachine-jre-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
+                "checksum": "7aaaeea2c9326ed95885973f79cd2dacb31012c0acf2ff85abdfbeba8f27f666",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-x64-musl_bin.tar.gz"
+              }
+            }
+          }
+        }
+      },
       "sapmachine-21.0.14+4": {
         "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-21.0.14%2B4",
         "ea": "true",
