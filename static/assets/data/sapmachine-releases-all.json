@@ -9139,6 +9139,13 @@
           "ea": "true",
           "assets": {
             "jdk": {
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz",
+                  "checksum": "5780d59bd522361bbefa7c27a2a28b40030136f282ad9599426e7959983b0b83",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz"
+                }
+              },
               "linux-x64": {
                 "tar.gz": {
                   "name": "sapmachine-jdk-25.0.6-ea.5_linux-x64_bin.tar.gz",
@@ -9155,6 +9162,13 @@
               }
             },
             "jre": {
+              "linux-ppc64le": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz",
+                  "checksum": "a4fef38bb5955c145b8f2a66461ad4030c9add5c0400048412862f7708bd5661",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz"
+                }
+              },
               "linux-x64": {
                 "tar.gz": {
                   "name": "sapmachine-jre-25.0.6-ea.5_linux-x64_bin.tar.gz",
