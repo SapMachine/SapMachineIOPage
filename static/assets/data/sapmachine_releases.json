@@ -368,6 +368,8 @@
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-aarch64_bin.tar.gz",
             "macos-x64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.dmg",
             "macos-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_windows-x64_bin.zip"
@@ -378,20 +380,11 @@
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_macos-aarch64_bin.tar.gz",
             "macos-x64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_macos-x64_bin.dmg",
             "macos-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_macos-x64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_windows-x64_bin.zip"
-          }
-        },
-        {
-          "tag": "sapmachine-21.0.14+4",
-          "jdk": {
-            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B4/sapmachine-jdk-21.0.14-ea.4_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B4/sapmachine-jdk-21.0.14-ea.4_macos-aarch64_bin.tar.gz"
-          },
-          "jre": {
-            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B4/sapmachine-jre-21.0.14-ea.4_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B4/sapmachine-jre-21.0.14-ea.4_macos-aarch64_bin.tar.gz"
           }
         }
       ],
@@ -404,6 +397,8 @@
             "linux-ppc64le": "sha256 70407fa76061e36e85c1dacf97ac4a0d338209f738d46ec453e224a393f3f065",
             "linux-x64": "sha256 9a919e16a552c331a355140edb55d5375a3fa9f47ecd6eafccba824b2bcad9f3",
             "linux-x64-musl": "sha256 24cb8c7e6310aa4d33b9118400aba2418eef3c1fb9e880a49638ca9dca456838",
+            "macos-aarch64-installer": "sha256 fb1f68bf326f02afbf12649fb14a3c22a53b211777133b19d87af704994ba694",
+            "macos-aarch64": "sha256 def9770a1d9906585a8bcfda6f82b8ad4bfbd75fe32d9a2238414bf1b198680a",
             "macos-x64-installer": "sha256 efa32c5cda034102bbeb6f9ca5f6af56ba9b70439431abdbf2570e8b306ef26b",
             "macos-x64": "sha256 f53d7f96994cd0d7385d308d3c792083843c2a3fd27ff8dd7a14821df54e1e40",
             "windows-x64": "sha256 64e9ed3ee84b0e29189ffb3dc4e2ec5f32fb184194208bd154011ff501a4279d"
@@ -414,20 +409,11 @@
             "linux-ppc64le": "sha256 f02bb908f11f3d07ed4d43307ee89be624545a7fe4ef471befc57f6c9b125e21",
             "linux-x64": "sha256 b34df2b54bfaf95f104235af6aa14f6ca2e81396b8603a3ed39ced13856287e5",
             "linux-x64-musl": "sha256 7aaaeea2c9326ed95885973f79cd2dacb31012c0acf2ff85abdfbeba8f27f666",
+            "macos-aarch64-installer": "sha256 36033a80ce2750e40fe433d94e22e8d2576396e595779b20b04d508ff683a823",
+            "macos-aarch64": "sha256 37c066a5a07ee666f93f5eb58a0588647ca36883b8aa137e04f8f552ebb01604",
             "macos-x64-installer": "sha256 5ed5dfb214dedafa115e27947f37e03acc27f907fb29d4dab64c43fd1654dda6",
             "macos-x64": "sha256 6261f2c0d3b562f7c9ab7d18a4fe20b2f5869b5bf315bfc1534be32c89108114",
             "windows-x64": "sha256 07f519a3d69c4200aa9c47244c2b85a3acf5bda715a69a0d0af04d8da1d5e2a0"
-          }
-        },
-        {
-          "tag": "sapmachine-21.0.14+4",
-          "jdk": {
-            "macos-aarch64-installer": "sha256 10d769fd62d31a1f51b7ffd6a118ef02d03890f66ff9ed3aba289acea7a6cd68",
-            "macos-aarch64": "sha256 65d934b8ce8b354b25eaa5a0a0ea1cdd4ff13d4f749a23b7659f0c526b068872"
-          },
-          "jre": {
-            "macos-aarch64-installer": "sha256 c13621cdf8a3574c1bc07229ced34eb35d855e28a086180da23e95e94bb36f64",
-            "macos-aarch64": "sha256 38a8ce619d05bf396b71fd24f3b30a064e62af41f9216b444250a60f9f9f1cf6"
           }
         }
       ]
