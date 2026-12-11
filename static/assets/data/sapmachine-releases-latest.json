@@ -303,6 +303,10 @@
       {
         "tag": "sapmachine-25.0.6+6",
         "jdk": {
+          "linux-x64-musl": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_linux-x64-musl_bin.tar.gz",
+            "checksum": "sha256 a6598d6e147eb72552d1966f064fd259a304be602a19928ba3d9a76ab5d72700"
+          },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_macos-aarch64_bin.dmg",
             "checksum": "sha256 8ee64addd8d944255c592a282a25f40e678a44460e187634c0053b476905546b"
@@ -313,6 +317,10 @@
           }
         },
         "jre": {
+          "linux-x64-musl": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_linux-x64-musl_bin.tar.gz",
+            "checksum": "sha256 74c89a09f9fcce194a92a65726d9b5da262598b207d76f111d95eabad34144a4"
+          },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_macos-aarch64_bin.dmg",
             "checksum": "sha256 962e9304aa635c05803a2d760baad03aec391c8266029c71ededa099aa17912c"
@@ -342,10 +350,6 @@
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jdk-25.0.6-ea.5_linux-x64_bin.tar.gz",
             "checksum": "sha256 ebff3971bf60c455ac92495d636068130ab5a90971a96e0f87662458625cd237"
           },
-          "linux-x64-musl": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jdk-25.0.6-ea.5_linux-x64-musl_bin.tar.gz",
-            "checksum": "sha256 469b27ae02eb650bf74affea342cce7e659e1257d69b39e973bb4da43f865949"
-          },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jdk-25.0.6-ea.5_windows-x64_bin.zip",
             "checksum": "sha256 746439476f933d00afd39fa00a66cfc529d5cf1dcd2027e667ca1cb5e0e061d8"
@@ -367,10 +371,6 @@
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_linux-x64_bin.tar.gz",
             "checksum": "sha256 9f76874681e751478af2b29e55351ad4ecc67850e77063f027ef623a0e80f9b6"
-          },
-          "linux-x64-musl": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_linux-x64-musl_bin.tar.gz",
-            "checksum": "sha256 1b17227227b10553dbdce4b520ed4ca3d0ed3154ea6ec88c4ac4f39dd8d19632"
           },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_windows-x64_bin.zip",
