@@ -7,6 +7,13 @@
         "ea": "true",
         "assets": {
           "jdk": {
+            "linux-x64": {
+              "tar.gz": {
+                "name": "sapmachine-jdk-29-ea.1_linux-x64_bin.tar.gz",
+                "checksum": "141045fccca28292148733f08d5963c9a69f162218bed41c00d2467a90fb1a1c",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64_bin.tar.gz"
+              }
+            },
             "linux-x64-musl": {
               "tar.gz": {
                 "name": "sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz",
@@ -16,6 +23,13 @@
             }
           },
           "jre": {
+            "linux-x64": {
+              "tar.gz": {
+                "name": "sapmachine-jre-29-ea.1_linux-x64_bin.tar.gz",
+                "checksum": "6921b940f786b4f083f54fc19c3148c26cf271c54cdbfc844c57679202695415",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64_bin.tar.gz"
+              }
+            },
             "linux-x64-musl": {
               "tar.gz": {
                 "name": "sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz",
