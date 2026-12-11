@@ -21,7 +21,8 @@ permissions:
   pull-requests: write
 
 jobs:
-  call:
+  update-diagnostics-data:
+    name: Update diagnostics data
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
     uses: SapMachine/SapMachineIOPage/.github/workflows/update-diagnostics-data.yml@b2961e3cf69ad47e76517636bf323b4219e5d070 # ci-shared

@@ -26,7 +26,8 @@ permissions:
   issues: write        # Needed to auto-create an issue on scheduled failures
 
 jobs:
-  call:
+  test-live-site:
+    name: Test live site
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
     uses: SapMachine/SapMachineIOPage/.github/workflows/test-live-site.yml@b2961e3cf69ad47e76517636bf323b4219e5d070 # ci-shared
