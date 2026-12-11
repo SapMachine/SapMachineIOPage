@@ -35,7 +35,7 @@ jobs:
     name: Update dependencies
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/auto-dependency-updates.yml@fb33bf48dfb1b518d13464cb57332f5297e339e0 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/auto-dependency-updates.yml@4cc2a8a7debbff8bf1b7289f032b10451ed4d67f # ci-shared
     # Pass only the secret the reusable workflow declares, not all secrets.
     secrets:
       SAPMACHINE_USER_TOKEN_CI: ${{ secrets.SAPMACHINE_USER_TOKEN_CI }}
