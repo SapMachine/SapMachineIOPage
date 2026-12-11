@@ -1,4 +1,35 @@
 {
+  "29": {
+    "lts": "false",
+    "updates": {
+      "29": {
+        "sapmachine-29+1": {
+          "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-29%2B1",
+          "ea": "true",
+          "assets": {
+            "jdk": {
+              "linux-x64-musl": {
+                "tar.gz": {
+                  "name": "sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz",
+                  "checksum": "b6c94b612f362c27e8077e26bd7595e26805729faf42376542ba8d442a3e39d8",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz"
+                }
+              }
+            },
+            "jre": {
+              "linux-x64-musl": {
+                "tar.gz": {
+                  "name": "sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz",
+                  "checksum": "6d17a062f1e67b94812b0a8b58dff568c739ef5baa6b4100e9558b8c50487451",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "28": {
     "lts": "false",
     "updates": {
