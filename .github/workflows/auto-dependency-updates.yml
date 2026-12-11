@@ -5,7 +5,7 @@
 # `ci-shared` branch (on: workflow_call). The `mode` input is defined here so the
 # "Run workflow" UI shows it; the reusable workflow reads it from the inherited
 # `github.event.inputs.mode` context (empty → 'safe' on scheduled runs).
-name: Automated dependency updates
+name: Update dependencies
 
 on:
   schedule:
@@ -35,7 +35,7 @@ jobs:
     name: Update dependencies
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/auto-dependency-updates.yml@b2961e3cf69ad47e76517636bf323b4219e5d070 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/auto-dependency-updates.yml@ed0d8bfcfb123970c106a152e67b94c3ae889d9e # ci-shared
     # Pass only the secret the reusable workflow declares, not all secrets.
     secrets:
       SAPMACHINE_USER_TOKEN_CI: ${{ secrets.SAPMACHINE_USER_TOKEN_CI }}

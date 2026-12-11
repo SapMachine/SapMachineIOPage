@@ -3,7 +3,7 @@
 # Publish the sapmachine.io page
 # Builds the Docusaurus site and deploys it directly to GitHub Pages.
 # Runs on pushes to the main branch and can also be triggered manually.
-name: Publish sapmachine.io page (GitHub Pages)
+name: (Re-)deploy sapmachine.io page
 
 on:
   # Run on pushes to the main branch
