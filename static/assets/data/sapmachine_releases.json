@@ -83,14 +83,18 @@
             "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64_bin.tar.gz",
-            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz"
+            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_macos-aarch64_bin.tar.gz"
           },
           "jre": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_aix-ppc64_bin.tar.gz",
             "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64_bin.tar.gz",
-            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz"
+            "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz",
+            "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_macos-aarch64_bin.dmg",
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_macos-aarch64_bin.tar.gz"
           }
         }
       ],
@@ -102,14 +106,18 @@
             "linux-aarch64": "sha256 e6ed780f26b7e0557ada06e34b44254d97c9a4d8121be1cff707eae64fb3d36c",
             "linux-ppc64le": "sha256 4178ea3ab285c1eaf3c28eba7344c2866584976004c56a54eaf6864aa7a6c45c",
             "linux-x64": "sha256 141045fccca28292148733f08d5963c9a69f162218bed41c00d2467a90fb1a1c",
-            "linux-x64-musl": "sha256 b6c94b612f362c27e8077e26bd7595e26805729faf42376542ba8d442a3e39d8"
+            "linux-x64-musl": "sha256 b6c94b612f362c27e8077e26bd7595e26805729faf42376542ba8d442a3e39d8",
+            "macos-aarch64-installer": "sha256 a1cac9324e3b3d1f35086298687f1b3d8f8e10175db80fcb1275259da70e7eb1",
+            "macos-aarch64": "sha256 a69088bdf3e59c9cea6210d5819a9b06b71bd6bc3b41cfc50074f0899278162e"
           },
           "jre": {
             "aix-ppc64": "sha256 41525482cb42c82f0531577c8918bd7fcdc61821a8016db02b1729290ad3ad13",
             "linux-aarch64": "sha256 9691097cee5aa4c649725a0122907ba8a574b6d3945057600dd3e6b41895020a",
             "linux-ppc64le": "sha256 65c63675a1c6da4ed81a1cd9c6f7c7112c638011921c6b85dac10f8727b9a788",
             "linux-x64": "sha256 6921b940f786b4f083f54fc19c3148c26cf271c54cdbfc844c57679202695415",
-            "linux-x64-musl": "sha256 6d17a062f1e67b94812b0a8b58dff568c739ef5baa6b4100e9558b8c50487451"
+            "linux-x64-musl": "sha256 6d17a062f1e67b94812b0a8b58dff568c739ef5baa6b4100e9558b8c50487451",
+            "macos-aarch64-installer": "sha256 9d48629eb52934708b612617da54ba0c1aebe4213a38cbc1db41906a80c36bb9",
+            "macos-aarch64": "sha256 a2cd582ac2451e32d5733e6b1ac89c25ab18ff799dfc7e61175c4d173c9bb4e0"
           }
         }
       ]
