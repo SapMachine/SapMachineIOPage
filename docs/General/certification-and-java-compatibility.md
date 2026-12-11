@@ -18,7 +18,11 @@ The following platform/OS combinations are certified by JCK:
 ## SapMachine 25
 
 * x86 (64bit) / Ubuntu 24
+* x86 (64bit) / Windows Server 2025
+* ppc64       / AIX 7.3
 * ppc64le     / RHEL 10
+* ppc64le     / SLES 16
+* aarch64     / macOS 23
 
 ## SapMachine 21
 
