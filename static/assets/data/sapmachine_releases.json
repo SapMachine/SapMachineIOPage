@@ -79,10 +79,14 @@
         {
           "tag": "sapmachine-29+1",
           "jdk": {
+            "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_aix-ppc64_bin.tar.gz",
+            "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz"
           },
           "jre": {
+            "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_aix-ppc64_bin.tar.gz",
+            "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz"
           }
@@ -92,10 +96,14 @@
         {
           "tag": "sapmachine-29+1",
           "jdk": {
+            "aix-ppc64": "sha256 17fa9917aa5edcf3fd5f09e912b05a8e7a02ec5ff0240de26326d3c6d5199bf8",
+            "linux-ppc64le": "sha256 4178ea3ab285c1eaf3c28eba7344c2866584976004c56a54eaf6864aa7a6c45c",
             "linux-x64": "sha256 141045fccca28292148733f08d5963c9a69f162218bed41c00d2467a90fb1a1c",
             "linux-x64-musl": "sha256 b6c94b612f362c27e8077e26bd7595e26805729faf42376542ba8d442a3e39d8"
           },
           "jre": {
+            "aix-ppc64": "sha256 41525482cb42c82f0531577c8918bd7fcdc61821a8016db02b1729290ad3ad13",
+            "linux-ppc64le": "sha256 65c63675a1c6da4ed81a1cd9c6f7c7112c638011921c6b85dac10f8727b9a788",
             "linux-x64": "sha256 6921b940f786b4f083f54fc19c3148c26cf271c54cdbfc844c57679202695415",
             "linux-x64-musl": "sha256 6d17a062f1e67b94812b0a8b58dff568c739ef5baa6b4100e9558b8c50487451"
           }
