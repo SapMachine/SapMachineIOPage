@@ -30,6 +30,6 @@ jobs:
     name: Test live site
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/test-live-site.yml@ed0d8bfcfb123970c106a152e67b94c3ae889d9e # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/test-live-site.yml@3ee07871319a839c691c9d0ba7f1b24a86e8efa0 # ci-shared
     # The reusable workflow declares no workflow_call secrets (checks run against
     # the public sapmachine.io site), so none are passed.

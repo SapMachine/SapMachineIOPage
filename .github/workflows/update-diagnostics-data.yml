@@ -25,7 +25,7 @@ jobs:
     name: Update diagnostics data
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/update-diagnostics-data.yml@ed0d8bfcfb123970c106a152e67b94c3ae889d9e # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/update-diagnostics-data.yml@3ee07871319a839c691c9d0ba7f1b24a86e8efa0 # ci-shared
     # Pass only the secret the reusable workflow declares, not all secrets.
     secrets:
       SAPMACHINE_PAT_ON_GITHUB_COM: ${{ secrets.SAPMACHINE_PAT_ON_GITHUB_COM }}
