@@ -85,7 +85,8 @@
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz",
             "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_macos-aarch64_bin.tar.gz"
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_macos-aarch64_bin.tar.gz",
+            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_windows-x64_bin.zip"
           },
           "jre": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_aix-ppc64_bin.tar.gz",
@@ -94,7 +95,8 @@
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz",
             "macos-aarch64-installer": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_macos-aarch64_bin.dmg",
-            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_macos-aarch64_bin.tar.gz"
+            "macos-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_macos-aarch64_bin.tar.gz",
+            "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_windows-x64_bin.zip"
           }
         }
       ],
@@ -108,7 +110,8 @@
             "linux-x64": "sha256 141045fccca28292148733f08d5963c9a69f162218bed41c00d2467a90fb1a1c",
             "linux-x64-musl": "sha256 b6c94b612f362c27e8077e26bd7595e26805729faf42376542ba8d442a3e39d8",
             "macos-aarch64-installer": "sha256 a1cac9324e3b3d1f35086298687f1b3d8f8e10175db80fcb1275259da70e7eb1",
-            "macos-aarch64": "sha256 a69088bdf3e59c9cea6210d5819a9b06b71bd6bc3b41cfc50074f0899278162e"
+            "macos-aarch64": "sha256 a69088bdf3e59c9cea6210d5819a9b06b71bd6bc3b41cfc50074f0899278162e",
+            "windows-x64": "sha256 8407cb11e41e2a774a01522c23031e72553a255c2f56fbf4f4438a2e6c9d4bc4"
           },
           "jre": {
             "aix-ppc64": "sha256 41525482cb42c82f0531577c8918bd7fcdc61821a8016db02b1729290ad3ad13",
@@ -117,7 +120,8 @@
             "linux-x64": "sha256 6921b940f786b4f083f54fc19c3148c26cf271c54cdbfc844c57679202695415",
             "linux-x64-musl": "sha256 6d17a062f1e67b94812b0a8b58dff568c739ef5baa6b4100e9558b8c50487451",
             "macos-aarch64-installer": "sha256 9d48629eb52934708b612617da54ba0c1aebe4213a38cbc1db41906a80c36bb9",
-            "macos-aarch64": "sha256 a2cd582ac2451e32d5733e6b1ac89c25ab18ff799dfc7e61175c4d173c9bb4e0"
+            "macos-aarch64": "sha256 a2cd582ac2451e32d5733e6b1ac89c25ab18ff799dfc7e61175c4d173c9bb4e0",
+            "windows-x64": "sha256 a2d2f320f4690011d59f4abb140520f50ac2a1c4acab9dcf446b82ca6d5fba90"
           }
         }
       ]
