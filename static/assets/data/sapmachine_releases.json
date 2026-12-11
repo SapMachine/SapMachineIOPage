@@ -288,6 +288,7 @@
           "tag": "sapmachine-25.0.6+6",
           "jdk": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_aix-ppc64_bin.tar.gz",
+            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_linux-x64-musl_bin.tar.gz",
@@ -296,6 +297,7 @@
           },
           "jre": {
             "aix-ppc64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_aix-ppc64_bin.tar.gz",
+            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_linux-aarch64_bin.tar.gz",
             "linux-ppc64le": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_linux-ppc64le_bin.tar.gz",
             "linux-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_linux-x64_bin.tar.gz",
             "linux-x64-musl": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jre-25.0.6-ea.6_linux-x64-musl_bin.tar.gz",
@@ -306,11 +308,9 @@
         {
           "tag": "sapmachine-25.0.6+5",
           "jdk": {
-            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jdk-25.0.6-ea.5_linux-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jdk-25.0.6-ea.5_windows-x64_bin.zip"
           },
           "jre": {
-            "linux-aarch64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_linux-aarch64_bin.tar.gz",
             "windows-x64": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_windows-x64_bin.zip"
           }
         },
@@ -331,6 +331,7 @@
           "tag": "sapmachine-25.0.6+6",
           "jdk": {
             "aix-ppc64": "sha256 61aebed331db8201d167420c4cb606c19daebb6ad0dede7097e82d86d6fb0e1c",
+            "linux-aarch64": "sha256 f5cf9a341676a87e6d3144f65727d94264d9445961d64e4e08918fe98f16f3b0",
             "linux-ppc64le": "sha256 90d52570673c1bf0fb025513de241b58b191f19fefc94c2607acca90b3eaa6eb",
             "linux-x64": "sha256 6fdb1be595451aae406e28b77ea4f6123109d56041fcbabd835f077a8543bd30",
             "linux-x64-musl": "sha256 a6598d6e147eb72552d1966f064fd259a304be602a19928ba3d9a76ab5d72700",
@@ -339,6 +340,7 @@
           },
           "jre": {
             "aix-ppc64": "sha256 5f4ac4b9f4bb739b2f5208478502ae1880dcba9c8935f95bd960a62a0b4f0b19",
+            "linux-aarch64": "sha256 7abdfc76f3f2061551d776e93bca093e604a47e8e219c3d1bf6833d3b5ac22b6",
             "linux-ppc64le": "sha256 551ada4c5633237ba2936a41de541551c8e5e4a1af5d3638be956949fe46d184",
             "linux-x64": "sha256 7d6ffaeedefdc7192bb6327b85f3707d22b89a790a64608f24e8a3cceddcb1dd",
             "linux-x64-musl": "sha256 74c89a09f9fcce194a92a65726d9b5da262598b207d76f111d95eabad34144a4",
@@ -349,11 +351,9 @@
         {
           "tag": "sapmachine-25.0.6+5",
           "jdk": {
-            "linux-aarch64": "sha256 836ad04b6bc353e7fb2146c3420aa38fbda0d0380f7b74e4d6bc92fd25d0c99c",
             "windows-x64": "sha256 746439476f933d00afd39fa00a66cfc529d5cf1dcd2027e667ca1cb5e0e061d8"
           },
           "jre": {
-            "linux-aarch64": "sha256 e6f6254a63062b36a3da9652046eb97582ed24bfb6159c3ab0d7ec4ad9dfe04f",
             "windows-x64": "sha256 189b0602087ef763dd9cc4354ae92e3d81123c634dd9f4aba2fbd2cc967f5ccf"
           }
         },
