@@ -3,6 +3,7 @@
 # on main via PR #210). The job logic is the reusable workflow of the same name
 # on the `ci-shared` branch (on: workflow_call). The `force` input is defined
 # here for the "Run workflow" UI and passed through to the reusable workflow.
+
 name: Update diagnostic tools data
 
 on:
@@ -18,14 +19,13 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   update-diagnostics-data:
     name: Update diagnostics data
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/update-diagnostics-data.yml@da1bc80160d58836a2b7647b562d37af29aeff42 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/update-diagnostics-data.yml@8f5c481e02204047019cf09f765466aa1261d215 # ci-shared
     # Pass only the secret the reusable workflow declares, not all secrets.
     secrets:
       SAPMACHINE_PAT_ON_GITHUB_COM: ${{ secrets.SAPMACHINE_PAT_ON_GITHUB_COM }}

@@ -5,6 +5,7 @@
 # branch. The job logic is the reusable workflow of the same name on the
 # `ci-shared` branch (on: workflow_call). The event `github` context is inherited
 # by the reusable, so its `github.event.workflow_run.*` checks still work.
+
 name: Test sapmachine.io live site
 
 on:
@@ -30,6 +31,6 @@ jobs:
     name: Test live site
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/test-live-site.yml@da1bc80160d58836a2b7647b562d37af29aeff42 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/test-live-site.yml@8f5c481e02204047019cf09f765466aa1261d215 # ci-shared
     # The reusable workflow declares no workflow_call secrets (checks run against
     # the public sapmachine.io site), so none are passed.

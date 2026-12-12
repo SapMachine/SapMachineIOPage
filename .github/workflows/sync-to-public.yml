@@ -3,6 +3,7 @@
 # Caller stub — push to `main` + manual trigger must live on `main`. The job
 # logic (sync to public mirror + trigger page build) is the reusable workflow
 # of the same name on the `ci-shared` branch (on: workflow_call).
+
 name: Publish content
 
 on:
@@ -23,7 +24,7 @@ jobs:
     name: Sync to public
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/sync-to-public.yml@da1bc80160d58836a2b7647b562d37af29aeff42 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/sync-to-public.yml@8f5c481e02204047019cf09f765466aa1261d215 # ci-shared
     # Pass only the secret the reusable workflow declares, not all secrets.
     secrets:
       SAPMACHINE_PAT_ON_GITHUB_COM: ${{ secrets.SAPMACHINE_PAT_ON_GITHUB_COM }}

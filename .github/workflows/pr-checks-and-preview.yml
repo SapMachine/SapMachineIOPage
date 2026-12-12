@@ -4,6 +4,7 @@
 # The job logic is the reusable workflow of the same name on the `ci-shared`
 # branch (on: workflow_call). The pull_request `github` context is inherited by
 # the reusable workflow, so no inputs need to be passed.
+
 name: PR checks and preview
 
 on:
@@ -29,6 +30,6 @@ jobs:
     name: PR checks and preview
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-checks-and-preview.yml@da1bc80160d58836a2b7647b562d37af29aeff42 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-checks-and-preview.yml@8f5c481e02204047019cf09f765466aa1261d215 # ci-shared
     # The reusable workflow declares no workflow_call secrets (PR checks run with
     # the automatic GITHUB_TOKEN), so none are passed.

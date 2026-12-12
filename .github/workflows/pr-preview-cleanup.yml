@@ -5,6 +5,7 @@
 # the same name on the `ci-shared` branch (on: workflow_call). The reusable logic
 # is pulled from the pinned commit SHA below, never from PR code — safe for
 # pull_request_target. The event `github` context is inherited by the reusable.
+
 name: PR preview cleanup
 
 on:
@@ -33,6 +34,6 @@ jobs:
     name: PR preview cleanup
     # Pinned to the ci-shared tip commit (immutable). Bump this SHA when the
     # reusable workflow on the `ci-shared` branch changes.
-    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-preview-cleanup.yml@da1bc80160d58836a2b7647b562d37af29aeff42 # ci-shared
+    uses: SapMachine/SapMachineIOPage/.github/workflows/pr-preview-cleanup.yml@8f5c481e02204047019cf09f765466aa1261d215 # ci-shared
     # The reusable workflow declares no workflow_call secrets (it uses the
     # job's built-in github.token), so no secrets are passed.
