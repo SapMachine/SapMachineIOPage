@@ -15,6 +15,10 @@
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jdk-29-ea.2_linux-ppc64le_bin.tar.gz",
             "checksum": "sha256 08c054cab3f818ed32efc2cae7098f0f5f3da639fbfe5b37f4a70caea3b5da44"
           },
+          "linux-x64-musl": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jdk-29-ea.2_linux-x64-musl_bin.tar.gz",
+            "checksum": "sha256 209e2aaa77141756ffb294a3b1642a24de883e79a90f4084691454a2cf3ae93f"
+          },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jdk-29-ea.2_macos-aarch64_bin.dmg",
             "checksum": "sha256 e1d98249ed365a99ee1907bbac2073f63b5a2b5d13b84f5522dc80ef6e7d2fd1"
@@ -32,6 +36,10 @@
           "linux-ppc64le": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jre-29-ea.2_linux-ppc64le_bin.tar.gz",
             "checksum": "sha256 8665aaae1bd91e39886e60d4e8d59ea5efcf7cc66392e7aef490d7beb7f91380"
+          },
+          "linux-x64-musl": {
+            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jre-29-ea.2_linux-x64-musl_bin.tar.gz",
+            "checksum": "sha256 3bb6354ce6bdf698a89f7909b56da514651404e385a83076ceff111e32e867f1"
           },
           "macos-aarch64-installer": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jre-29-ea.2_macos-aarch64_bin.dmg",
@@ -54,10 +62,6 @@
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64_bin.tar.gz",
             "checksum": "sha256 141045fccca28292148733f08d5963c9a69f162218bed41c00d2467a90fb1a1c"
           },
-          "linux-x64-musl": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_linux-x64-musl_bin.tar.gz",
-            "checksum": "sha256 b6c94b612f362c27e8077e26bd7595e26805729faf42376542ba8d442a3e39d8"
-          },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_windows-x64_bin.zip",
             "checksum": "sha256 8407cb11e41e2a774a01522c23031e72553a255c2f56fbf4f4438a2e6c9d4bc4"
@@ -71,10 +75,6 @@
           "linux-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64_bin.tar.gz",
             "checksum": "sha256 6921b940f786b4f083f54fc19c3148c26cf271c54cdbfc844c57679202695415"
-          },
-          "linux-x64-musl": {
-            "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_linux-x64-musl_bin.tar.gz",
-            "checksum": "sha256 6d17a062f1e67b94812b0a8b58dff568c739ef5baa6b4100e9558b8c50487451"
           },
           "windows-x64": {
             "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jre-29-ea.1_windows-x64_bin.zip",
