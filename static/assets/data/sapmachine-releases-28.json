@@ -7,11 +7,25 @@
         "ea": "true",
         "assets": {
           "jdk": {
+            "aix-ppc64": {
+              "tar.gz": {
+                "name": "sapmachine-jdk-28-ea.28_aix-ppc64_bin.tar.gz",
+                "checksum": "a110d9959443a893fd7a2e678833b015457257903e1c66f1ea51e50a1388c87a",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jdk-28-ea.28_aix-ppc64_bin.tar.gz"
+              }
+            },
             "linux-ppc64le": {
               "tar.gz": {
                 "name": "sapmachine-jdk-28-ea.28_linux-ppc64le_bin.tar.gz",
                 "checksum": "de132c434d6f65f5c3a41946e4b67562b1f492a001a8e44ab1e486a90edbaf4c",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jdk-28-ea.28_linux-ppc64le_bin.tar.gz"
+              }
+            },
+            "linux-x64": {
+              "tar.gz": {
+                "name": "sapmachine-jdk-28-ea.28_linux-x64_bin.tar.gz",
+                "checksum": "972a7012584ef8530bd34bca721db44e32f85dde2862554bce3ad53ec2b50138",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jdk-28-ea.28_linux-x64_bin.tar.gz"
               }
             },
             "macos-aarch64": {
@@ -28,11 +42,25 @@
             }
           },
           "jre": {
+            "aix-ppc64": {
+              "tar.gz": {
+                "name": "sapmachine-jre-28-ea.28_aix-ppc64_bin.tar.gz",
+                "checksum": "916c92f9d44b6047206097c46a83c4ad851b5827b98d5f452bf2dab2db26eead",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jre-28-ea.28_aix-ppc64_bin.tar.gz"
+              }
+            },
             "linux-ppc64le": {
               "tar.gz": {
                 "name": "sapmachine-jre-28-ea.28_linux-ppc64le_bin.tar.gz",
                 "checksum": "3943dc094de78748649da934ec48f1a24dee52706925323708ac5cd41d359e10",
                 "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jre-28-ea.28_linux-ppc64le_bin.tar.gz"
+              }
+            },
+            "linux-x64": {
+              "tar.gz": {
+                "name": "sapmachine-jre-28-ea.28_linux-x64_bin.tar.gz",
+                "checksum": "22982332cf59b01a5d8d41d21b874737fad58d6b445fa8c2def36da354ba4305",
+                "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jre-28-ea.28_linux-x64_bin.tar.gz"
               }
             },
             "macos-aarch64": {
