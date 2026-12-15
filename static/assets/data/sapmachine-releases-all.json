@@ -128,6 +128,40 @@
     "lts": "false",
     "updates": {
       "28": {
+        "sapmachine-28+28": {
+          "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-28%2B28",
+          "ea": "true",
+          "assets": {
+            "jdk": {
+              "macos-aarch64": {
+                "dmg": {
+                  "name": "sapmachine-jdk-28-ea.28_macos-aarch64_bin.dmg",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jdk-28-ea.28_macos-aarch64_bin.dmg",
+                  "checksum": "8c61c7efb4b83f77aa1350eb82a049369d7ab6d32e1b5b07d7adaf2f871a6ea1"
+                },
+                "tar.gz": {
+                  "name": "sapmachine-jdk-28-ea.28_macos-aarch64_bin.tar.gz",
+                  "checksum": "bc5befe93d5e09da0691017509cd1909930c302154aac1d3c7b338ea47c3b491",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jdk-28-ea.28_macos-aarch64_bin.tar.gz"
+                }
+              }
+            },
+            "jre": {
+              "macos-aarch64": {
+                "dmg": {
+                  "name": "sapmachine-jre-28-ea.28_macos-aarch64_bin.dmg",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jre-28-ea.28_macos-aarch64_bin.dmg",
+                  "checksum": "6c959cd30c6eec02b84d475149ce45c0a497f9e021a1d90dc6ccc8e8f195d150"
+                },
+                "tar.gz": {
+                  "name": "sapmachine-jre-28-ea.28_macos-aarch64_bin.tar.gz",
+                  "checksum": "32eef3ec3d8ab8c0d93d82848552881e9752b64af65fa9c412cdc5221b6b1cd6",
+                  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B28/sapmachine-jre-28-ea.28_macos-aarch64_bin.tar.gz"
+                }
+              }
+            }
+          }
+        },
         "sapmachine-28+27": {
           "url": "https://github.com/SAP/SapMachine/releases/tag/sapmachine-28%2B27",
           "ea": "true",
